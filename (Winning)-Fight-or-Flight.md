@@ -1,3 +1,4 @@
-When you win the fight it makes the monster flees the character while making fear slightly rise and xp(experience) is increased by a percentage based on the monster.
+Fight - It makes the monster flees the character until unseen from the character then will start to target the character again. this will also make xp(experience) increase by an amount based on what monster they beat.
 
-When you win a flight you are able to run away from the monster because the monster becomes slower for a short period of time. The character will gain a percentage of xp(experience) based on the monster but fear will rise as well.
+Flight - The characters will be able to run away from the monster because it becomes slower for a short period of time. 
+The character will gain an amount of xp(experience) based on the monster defeated, and fear will rise slightly as well.
