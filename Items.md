@@ -1,4 +1,5 @@
 **Description**
+
 Items that are lootable and useful for general progression of the gameplay.
 
 **Types**
