@@ -17,3 +17,7 @@ Fight - It makes the monster flees the character until unseen from the character
 Flight - The characters will be able to run away from the monster because it becomes slower for a short period of time. The character will gain an amount of xp(experience) based on the monster defeated, and fear will rise slightly as well.
 
 **Losing**
+
+Fight - The character will take an amount of damage based on the monster and fear will rise a good amount.
+
+Flight - The character will take half the amount of damage based on the monster and fear will rise exponentially.
