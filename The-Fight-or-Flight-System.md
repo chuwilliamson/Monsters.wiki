@@ -15,3 +15,6 @@ The button sequence will be primarily for the Fight and the joystick direction w
 
 
 **Losing**
+Fight - The character will take an amount of damage based on the monster and fear will rise a good amount.
+
+Flight - The character will take half the amount of damage based on the monster and fear will rise exponentially.
