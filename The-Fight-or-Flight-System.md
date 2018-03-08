@@ -1,3 +1,5 @@
+**Description**
+
 The stats will make the difficulty of what the player chooses to do.
 
 ex. of monster better than character  - 
@@ -8,3 +10,8 @@ The character is faster than the monster = flight is shorter and slower button s
 
 
 The button sequence will be primarily for the Fight and the joystick direction will be primarily used for Flight.
+
+**Winning**
+
+
+**Losing**
