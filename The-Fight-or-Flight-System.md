@@ -2,11 +2,11 @@
 
 The stats will make the difficulty of what the player chooses to do.
 
-ex. of monster better than character  - 
-The monsters speed is greater than the characters speed = flight is longer and shorter time to do the sequence.
+ex. of the monster being better than the character  - 
+The monsters speed is greater than the characters speed = flight sequence is longer and the player will have less time to do the sequence.
 
-ex. of the character better than the monster - 
-The character is faster than the monster = flight is shorter and longer time to do the sequence.
+ex. of the character being better than the monster - 
+The character is faster than the monster = flight sequence is shorter and the player will have more time to do the sequence.
 
 The button sequence will be primarily for the Fight and the joystick direction will be primarily used for Flight.
 
