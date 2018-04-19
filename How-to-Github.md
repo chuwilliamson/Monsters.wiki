@@ -1,9 +1,13 @@
-step one: update your Master branch
+1: Update your Master branch.
 
-step two: create a branch of what you are doing 
+2: Create a branch of what you are doing.
 
-step three: push your work to your branch 
+3: Push your work to your branch. 
 
-step four: after work is done do a pull request of your branch
+4: Update your branch from master.
 
-step five: do not accept your own pull request!!!!!
+5: Make a pull request when done working on the task.
+
+6: After pull request is merged the branch will be deleted.
+
+7: Start back at step 1.
