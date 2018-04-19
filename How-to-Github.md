@@ -1,13 +1,19 @@
-1: Update your Master branch.
+1: Update your "Master" branch.
 
-2: Create a branch of what you are doing.
+2: If no open branch exists, create one from "Master" branch, then publish
 
-3: Push your work to your branch. 
+3: Update any open branches from "Master" branch, then sync.
 
-4: Update your branch from master.
+4: Commit your work to your open branch, then sync.
 
-5: Make a pull request when done working on the task.
+5: Update any open branches from "Master" branch, then sync.
 
-6: After pull request is merged the branch will be deleted.
+6: Make a pull request when done working on the task.
 
-7: Start back at step 1.
+7: DO NOT MAKE ANOTHER PULL REQUEST UNTIL YOUR CURRENT ONE IS MERGED.
+
+8: If you need to make changes to the pull request you can still commit them to that branch before it is merged.
+
+9: After pull request is merged that branch will be deleted.
+
+10: Start back at step 1.
