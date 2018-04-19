@@ -1,5 +1,7 @@
 
-***IF AT ANY POINT IN THIS PROCESS YOU ARE MET WITH A "CONFLICT" STOP AND GET WITH A PROGRAMMER***
+***IF AT ANY POINT IN THIS PROCESS YOU ARE MET WITH A "CONFLICT" STOP AND GET WITH A PROGRAMMER.***
+
+***DO NOT MAKE ANOTHER PULL REQUEST UNTIL YOUR CURRENT ONE IS MERGED.***
 
 1: Update your "Master" branch.
 
@@ -13,10 +15,8 @@
 
 6: Make a pull request when done working on the task.
 
-7: ***DO NOT MAKE ANOTHER PULL REQUEST UNTIL YOUR CURRENT ONE IS MERGED.***
+7: If you need to make changes to the pull request you can still commit changes to that branch before it is merged.
 
-8: If you need to make changes to the pull request you can still commit changes to that branch before it is merged.
+8: After pull request is merged that branch will be deleted.
 
-9: After pull request is merged that branch will be deleted.
-
-10: Start back at step 1.
+9: Start back at step 1.
